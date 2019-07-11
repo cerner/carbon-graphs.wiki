@@ -1,1 +1,11 @@
-1
+## Available Graph Types
+- Line
+- Multi-Line
+- Paired Result
+- Multi-Paired Result
+- Spline
+- Non-Contiguous Line
+- Bar
+- Combination
+- Gantt
+- Timeline
