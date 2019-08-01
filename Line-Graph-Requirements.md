@@ -41,7 +41,6 @@
 | If the Y Axis contains negative values, the graph shall display reference line at 0. [CH07312018.01]      | [MPD-W-1-000000151274_Carbon - Add Reference Line for Y Axis](https://jira2.cerner.com/browse/MPAGESCORE-26613) |
 | The reference line shall be displayed as a horizontal line that spans the width of the graph. [CH08222018.01]      | [MPD-W-1-000000151274_Carbon - Add Reference Line for Y Axis](https://jira2.cerner.com/browse/MPAGESCORE-26613) |
 | The consumer shall have the option to disable axis range rounding for the X axis and both Y axes. [CH01312019.01]      | [MPD-W-1-000000151274_Carbon - Add Reference Line for Y Axis](https://jira2.cerner.com/browse/MPAGESCORE-26613) |
-
 | **X-Axis**      |  |
 | The graph will support the display of one X-Axis.    [CH10252017.70]      | Test Plan Tracing |
 | The X-Axis shall display at the bottom of the graph.     [CH10252017.71]      | Test Plan Tracing |
