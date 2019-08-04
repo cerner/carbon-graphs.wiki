@@ -4,8 +4,6 @@
   </a>
 </div>
 <h2 align="center">
-  Functional requirements
-</h2>
 
 * [Line](https://github.com/cerner/carbon-graphs/wiki/Line-Graph-Requirements)
 * [Multi-Line](https://github.com/cerner/carbon-graphs/wiki/Multi---Line-Graph)
