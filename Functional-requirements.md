@@ -3,7 +3,6 @@
     <img width="128" height="128" alt="Click for demo" src="https://github.com/cerner/carbon-graphs/raw/master/build/assets/icons/Carbon_256.png">
   </a>
 </div>
-<h2 align="center">
 
 * [Line](https://github.com/cerner/carbon-graphs/wiki/Line-Graph-Requirements)
 * [Multi-Line](https://github.com/cerner/carbon-graphs/wiki/Multi---Line-Graph)
