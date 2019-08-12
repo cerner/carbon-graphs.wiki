@@ -1,4 +1,3 @@
-# Line Graph
 | Requirement      | Test Plan Tracing |
 | ----------- | ----------- |
 | **Legend**      |        |
