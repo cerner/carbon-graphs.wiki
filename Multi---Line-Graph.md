@@ -79,6 +79,7 @@
 | The system shall display region face up by default. [CH02052018.03]      | Test Plan Tracing |
 | When a data type is toggled off within the legend, the system shall remove the region. [CH02052018.04]      | Test Plan Tracing |
 | When data type is toggled off within the legend, and legend item is hovered upon, the region will not display. [CH02052018.05]      | Test Plan Tracing |
+| The system shall display regions face up when multiple data sets have regions with identical parameters.  [CH08162019.01]      | Test Plan Tracing |
 | **Non-Contiguous Data**      | |
 | If null data is sent for Y-axis for a particular data point, the system shall end the line at the previous data point. The system shall create a new line with the next valid data point received. [CH02202018.03]      | Test Plan Tracing |
 | **Criticality Indicators**      | Test Plan Tracing |
