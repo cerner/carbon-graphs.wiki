@@ -1,1 +1,2 @@
+* [Carbon Graphs OSS announcement](https://engineering.cerner.com/blog/carbon-graphs-open-source-visualization-api/) 
 * [Functional requirements](https://github.com/cerner/carbon-graphs/wiki/Functional-requirements)
