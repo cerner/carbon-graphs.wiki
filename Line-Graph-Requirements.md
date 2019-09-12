@@ -1,4 +1,4 @@
-| Requirement      | Test Plan TracingTest |
+| Requirement      | Test Plan Tracing |
 | ----------- | ----------- |
 | **Legend**      |        |
 | A legend shall display for each graph and include a label for each data series that makes up a specific graph.   [CH10252017.41]    | [Test ID: 435084 MPD-W-1-000000129585- Fusion Graphing - Gantt Chart](td://td_validation_tests.ip.qualitycenter.cerner.com/qcbin/TestPlanModule-00000000395028973?EntityType=ITest&EntityID=435084) |
